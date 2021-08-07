@@ -2,7 +2,7 @@
 
 #### Mongo Client
 
-Mongo Client is part of [framework](http://devops01.icico.net.ir/nicico/cost-framework/wikis/home) , Use Spring
+Mongo Client is part of [framework](https://github.com/nimamoosavi/core/wiki) , Use Spring
 
 [[/images/Diagram.png | "Framework Diagram"]]
 
