@@ -14,7 +14,7 @@ MongoTemplate to provide below feature
 > - Change field name by content of desired variable
 
 ## Requirements
-The library works with Java 8+, cost framework 1.0.1+
+The library works with Java 8+, ladder framework 1.0.1+
 
 ## Hello World
 
