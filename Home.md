@@ -7,7 +7,7 @@ Mongo Client is part of [framework](https://github.com/nimamoosavi/core/wiki) , 
 [[/images/Diagram.png | "Framework Diagram"]]
 
 MongoTemplate to provide below feature
-> - Implementation of GeneralRepository for [CRUD Project](http://devops01.icico.net.ir/nicico/cost-crud/wikis/home)
+> - Implementation of GeneralRepository for [CRUD Project](https://github.com/nimamoosavi/crud/wiki)
 > - Sequence service
 > - Modify fieldName dynamically before save and after fetch even in runtime
 > - relocate nested field of a map object dynamically even in runtime which means before save and after fetch  
