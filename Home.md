@@ -4,7 +4,7 @@
 
 Mongo Client is part of [framework](http://devops01.icico.net.ir/nicico/cost-framework/wikis/home) , Use Spring
 
-![Mongo-Client-Diagram]&#40;/images/Diagram.png "Framework Diagram"&#41;
+[[/images/Diagram.png | "Framework Diagram"]]
 
 MongoTemplate to provide below feature
 > - Implementation of GeneralRepository for [CRUD Project](http://devops01.icico.net.ir/nicico/cost-crud/wikis/home)
