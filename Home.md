@@ -2,9 +2,9 @@
 
 #### Mongo Client
 
-Mongo Client is part of [framework](https://github.com/nimamoosavi/core/wiki) , Use Spring
+Mongo Client is part of [Core](https://github.com/nimamoosavi/core/wiki) , Use Spring
 
-[[/images/Diagram.png | "Framework Diagram"]]
+[[/images/Diagram.png | "Core Diagram"]]
 
 MongoTemplate to provide below feature
 > - Implementation of GeneralRepository for [CRUD Project](https://github.com/nimamoosavi/crud/wiki)
